@@ -139,7 +139,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 05 November 2026 - To: 05 December 2026
+From: 06 November 2026 - To: 06 December 2026
 
 Other      1 hr 27 mins          ██████████████▓░░░░░░░░░░   59.14 %
 C++        35 mins               ██████░░░░░░░░░░░░░░░░░░░   23.86 %
