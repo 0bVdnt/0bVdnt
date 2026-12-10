@@ -126,8 +126,6 @@
 <br>
 
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [0bVdnt/eld](https://github.com/0bVdnt/eld) from [qualcomm/eld](https://github.com/qualcomm/eld)<br>
-2. ⭐ Starred [qualcomm/eld](https://github.com/qualcomm/eld)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
