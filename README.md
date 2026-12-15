@@ -137,7 +137,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 12 November 2026 - To: 12 December 2026
+From: 13 November 2026 - To: 13 December 2026
 
 Other      1 hr 22 mins          ███████████████████▓░░░░░   78.18 %
 kitty      11 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   11.02 %
