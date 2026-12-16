@@ -137,13 +137,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 13 November 2026 - To: 13 December 2026
+From: 15 November 2026 - To: 15 December 2026
 
-Other      1 hr 22 mins          ███████████████████▓░░░░░   78.18 %
-kitty      11 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   11.02 %
-Diff       10 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.94 %
-hyprlang   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.71 %
-Lua        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 %
+Other   1 hr 22 mins          ██████████████████████▒░░   88.72 %
+Diff    10 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   11.28 %
 ```
 
 <!--END_SECTION:waka-->
