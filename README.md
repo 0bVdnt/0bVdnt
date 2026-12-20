@@ -126,6 +126,8 @@
 <br>
 
 <!--RECENT_ACTIVITY:start-->
+1. ⭐ Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)<br>
+2. ⭐ Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
